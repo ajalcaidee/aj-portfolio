@@ -55,7 +55,7 @@ strong:hover { color: #5eead4; }
 
 
 
-.profile-photo { display: block; width: min(100%, 20rem); height: auto; max-height: min(26.667rem, 40vh); margin: 2rem 0 0; object-fit: contain; object-position: center center; border: 0; border-radius: 0; }
+.profile-photo { display: block; width: min(100%, 20rem); height: auto; max-height: min(26.667rem, 40vh); margin: 2rem 0 0; object-fit: contain; object-position: center center; border: 1px solid rgba(148, 163, 184, .28); border-radius: .25rem; }
 
 
 
@@ -142,3 +142,9 @@ strong:hover { color: #5eead4; }
 [data-theme="light"] .theme-toggle { border-color: rgba(15,23,42,.16); color: #475569; }
 [data-theme="light"] .contact-field-label { color: #475569; }
 
+
+@keyframes portrait-arrive { from { opacity: 0; transform: translateY(12px) scale(.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.profile-photo { animation: portrait-arrive 700ms cubic-bezier(.2,.7,.2,1) both; transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease; }
+.profile-photo:hover { transform: translateY(-4px); border-color: rgba(94, 234, 212, .72); box-shadow: 0 12px 28px rgba(0, 0, 0, .2); }
+[data-theme="light"] .profile-photo:hover { box-shadow: 0 12px 28px rgba(15, 23, 42, .12); }
+@media (prefers-reduced-motion: reduce) { .profile-photo { animation: none; transition: none; } }

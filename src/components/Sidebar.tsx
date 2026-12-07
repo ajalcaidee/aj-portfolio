@@ -14,7 +14,7 @@ export function Sidebar() {
             <h2 className="mt-3 text-lg font-medium tracking-tight text-slate-200 sm:text-xl">{portfolio.role}</h2>
             <p className="mt-4 max-w-xs leading-normal text-slate-400">{portfolio.tagline}</p>
           </div>
-          <img className="profile-photo" src="/aj-profile-20261207.jpeg" alt="Portrait of AJ J. Alcaide" />
+          <img className="profile-photo" src="/aj-profile.png" alt="Portrait of AJ J. Alcaide" />
         </div>
         <ul aria-label="Social links" className="mt-10 flex items-center gap-5 text-slate-400 lg:mt-0">
           {portfolio.socialLinks.map(({ label, href, icon }) => {
@@ -26,3 +26,4 @@ export function Sidebar() {
     </>
   )
 }
+

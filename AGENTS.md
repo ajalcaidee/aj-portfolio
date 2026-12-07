@@ -128,3 +128,6 @@ Build a polished, responsive developer e-portfolio for AJ J. Alcaide, a 4th-Year
 
 
 
+
+- [x] Add a subtle portrait entrance animation and teal outline hover lift; reduced-motion preference disables portrait animation. Exact next task: replace remaining placeholder résumé/skills details with verified information, then build and deploy updates through the connected Cloudflare project.
+- [x] Add a subtle portrait entrance animation and teal outline hover lift; reduced-motion preference disables portrait animation. Exact next task: replace remaining placeholder résumé/skills details with verified information, then build and deploy updates through the connected Cloudflare project.
