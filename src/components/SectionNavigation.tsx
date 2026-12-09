@@ -18,7 +18,7 @@ export function SectionNavigation({ theme, onToggleTheme }: SectionNavigationPro
 
   return (
     <nav aria-label="In-page navigation" className="section-navigation mb-12 flex flex-wrap items-center gap-x-8 gap-y-3 border-b border-slate-700/60 pb-4 lg:mb-16">
-      <div className="flex flex-1 flex-wrap gap-x-8 gap-y-3">
+      <div className="section-navigation-items flex flex-1 flex-wrap gap-x-8 gap-y-3">
         {navItems.map(({ id, label }) => {
           const active = activeSection === id
           return (

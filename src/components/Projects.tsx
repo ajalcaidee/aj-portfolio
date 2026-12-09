@@ -6,12 +6,24 @@ export function Projects() {
   return (
     <section id="projects" aria-labelledby="projects-heading" className="mt-24 scroll-mt-24 lg:mt-36">
       <SectionHeading>Projects</SectionHeading>
-      <h2 id="projects-heading" className="sr-only">Projects</h2>
-      <ul className="card-list space-y-2">
-        {portfolio.projects.map((project: ProjectItem) => (
-          <li key={project.title} className="card group rounded-md p-4 transition-all duration-300 sm:p-5">
+      <div className="section-kicker"><span>03</span><span>Selected work</span></div>
+      <h2 id="projects-heading" className="section-title">A few things I’ve <em>made.</em></h2>
+      <ul className="card-list project-list">
+        {portfolio.projects.map((project: ProjectItem, index) => (
+          <li key={project.title} className="card project-card group transition-all duration-300">
+            <div className="project-card-top"><span className="project-number">0{index + 1} / 0{portfolio.projects.length}</span><span className="project-mark" aria-hidden="true">✳</span></div>
             {project.subtitle && <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-slate-500">{project.subtitle}</p>}
             {project.category && <p className="mb-2 text-xs text-slate-500">{project.category} · {project.technologies.join(', ')}</p>}
+            {project.title === 'TAG' && <img className="project-artwork" src="/tag-project.jpg" alt="TAG — Code-Blooded, a 3D parkour and AI chase game" loading="lazy" />}
+            {project.screenshots && (
+              <div className="project-gallery" aria-label={`${project.title} screenshots`}>
+                {project.screenshots.map((screenshot, screenshotIndex) => (
+                  <figure className={`project-gallery-item${screenshotIndex === 0 ? ' featured' : ''}`} key={screenshot.src}>
+                    <img src={screenshot.src} alt={screenshot.alt} loading="lazy" />
+                  </figure>
+                ))}
+              </div>
+            )}
             <h3 className="font-medium leading-snug text-slate-200">
               {project.href ? <a className="inline-flex items-center gap-1 transition-colors hover:text-teal-300 focus-visible:text-teal-300" href={project.href} target="_blank" rel="noreferrer">{project.title}<ArrowUpRight aria-hidden="true" className="arrow-icon transition-transform duration-200" size={16} /></a> : <span>{project.title}</span>}
             </h3>

@@ -26,6 +26,7 @@ export function Contact() {
   return (
     <section id="contact" aria-labelledby="contact-heading" className="mt-24 scroll-mt-24 lg:mt-36">
       <SectionHeading>Contact</SectionHeading>
+      <div className="section-kicker"><span>04</span><span>Say hello</span></div>
       <h2 id="contact-heading" className="max-w-2xl text-4xl font-bold leading-tight tracking-tight text-slate-200 sm:text-5xl">
         {portfolio.contact.headlineLead} <span className="text-slate-400">{portfolio.contact.headlineEmphasis}</span><br className="hidden sm:block" /> {portfolio.contact.headlineEnd}
       </h2>

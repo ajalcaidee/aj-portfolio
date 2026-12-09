@@ -19,6 +19,7 @@ export type ProjectItem = {
   highlights?: string[]
   workflowStages?: string[]
   technologyGroups?: { label: string; technologies: string }[]
+  screenshots?: { src: string; alt: string }[]
 }
 
 export const portfolio = {
@@ -88,6 +89,31 @@ export const portfolio = {
         'Developed responsive player movement and parkour mechanics for navigating obstacles smoothly.',
         'Built and arranged the 3D obstacle course layout to create an engaging, challenging flow.',
         'Worked on the AI chaser logic so the enemy actively pursues the player through the course and triggers elimination on contact.',
+      ],
+    },
+    {
+      title: 'MY ANA',
+      subtitle: 'SQL Educational Quiz Game',
+      category: 'Educational Game',
+      role: 'Game Developer',
+      description: 'MY ANA is a quiz-based educational game that helps players practice SQL through multiple-choice questions, progressive difficulty levels, points, and a leaderboard.',
+      technologies: ['SQL', 'Database Concepts', 'Quiz Game'],
+      highlights: [
+        'Organizes SQL quiz content into Easy, Normal, and Hard difficulty levels.',
+        'Uses multiple-choice questions to help players practice SQL queries and database concepts.',
+        'Includes points, level progression, player profiles, and a leaderboard to encourage continued learning.',
+      ],
+      screenshots: [
+        { src: '/my-ana/screen-01.png', alt: 'MY ANA main menu with Easy, Normal, and Hard game modes' },
+        { src: '/my-ana/screen-02.png', alt: 'MY ANA login and sign-up screen' },
+        { src: '/my-ana/screen-03.png', alt: 'Easy difficulty level selection screen' },
+        { src: '/my-ana/screen-04.png', alt: 'Normal difficulty level selection screen' },
+        { src: '/my-ana/screen-05.png', alt: 'Hard difficulty level selection screen' },
+        { src: '/my-ana/screen-06.png', alt: 'SQL quiz question with multiple-choice answers' },
+        { src: '/my-ana/screen-07.png', alt: 'Another SQL quiz question with multiple-choice answers' },
+        { src: '/my-ana/screen-08.png', alt: 'Quiz completion screen showing points and next-level controls' },
+        { src: '/my-ana/screen-09.png', alt: 'Player profile and leaderboard screen' },
+        { src: '/my-ana/screen-10.png', alt: 'Player profile and leaderboard in the MY ANA game' },
       ],
     },
   ] satisfies ProjectItem[],
